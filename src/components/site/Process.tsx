@@ -88,8 +88,8 @@ export function Timeline() {
             How long will it take?
           </h2>
           <p className="mt-4 text-lg text-muted-foreground">
-            Realistic estimates based on 350+ completed projects. Your exact schedule is fixed in the
-            quote.
+            Realistic estimates based on 50+ completed society projects and 125+ lakh sq. ft.
+            painted. Your exact schedule is fixed in the quote.
           </p>
         </div>
         <div className="reveal mt-12 overflow-hidden rounded-3xl border border-border bg-card shadow-soft">

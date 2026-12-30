@@ -1,5 +1,6 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { PageHero } from "@/components/site/PageHero";
+import { SocietyServices } from "@/components/site/SocietyServices";
 import { ServiceFaq, ServicesFull } from "@/components/site/Services";
 import { CtaBand } from "@/components/site/CtaBand";
 import exteriorImg from "@/assets/exterior-painters.jpg";
@@ -7,13 +8,13 @@ import exteriorImg from "@/assets/exterior-painters.jpg";
 export const Route = createFileRoute("/services")({
   head: () => ({
     meta: [
-      { title: "Services — Exterior, Interior Painting & Waterproofing | ShubhRang" },
+      { title: "Services — Exterior, Interior Painting & Waterproofing | Janvi Construction" },
       {
         name: "description",
         content:
           "Society exterior painting, interior painting, terrace waterproofing, structural repairs and texture walls — with what's included and starting prices.",
       },
-      { property: "og:title", content: "Painting & waterproofing services | ShubhRang" },
+      { property: "og:title", content: "Painting & waterproofing services | Janvi Construction" },
       {
         property: "og:description",
         content: "Everything your building needs, from crack repair to premium finishes, under one team.",
@@ -34,6 +35,7 @@ function ServicesPage() {
         title={<>Painting, waterproofing & repairs — all under one roof.</>}
         text="See exactly what's included in every job and where prices start, so your committee can plan with confidence."
       />
+      <SocietyServices />
       <ServicesFull />
       <ServiceFaq />
       <div className="pt-24 lg:pt-32" />

@@ -1,11 +1,11 @@
 const stats = [
-  { value: "18+", label: "Years of experience" },
-  { value: "350+", label: "Societies painted" },
-  { value: "2.4M", label: "Sq. ft. completed" },
-  { value: "98%", label: "Clients who refer us" },
+  { value: "2015", label: "Established in painting & repairs" },
+  { value: "50+", label: "Societies repainted" },
+  { value: "125L+", label: "Sq. ft. painting completed" },
+  { value: "5 Yrs", label: "Awards by principal companies" },
 ];
 
-const brands = ["Asian Paints", "Berger", "Dulux", "Nerolac", "Dr. Fixit", "Indigo", "Nippon"];
+const brands = ["Asian Paints", "Berger", "Dulux", "JSW Paints", "Nerolac", "Dr. Fixit", "Indigo", "Nippon"];
 
 export function Stats() {
   return (

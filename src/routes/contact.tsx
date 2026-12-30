@@ -6,13 +6,13 @@ import heroImg from "@/assets/hero-society.jpg";
 export const Route = createFileRoute("/contact")({
   head: () => ({
     meta: [
-      { title: "Contact — Book a Free Site Visit | ShubhRang" },
+      { title: "Contact — Book a Free Site Visit | Janvi Construction" },
       {
         name: "description",
         content:
           "Request a free site inspection and fixed quote for your society, apartment or commercial building. Offices in Pune, Mumbai and Nashik.",
       },
-      { property: "og:title", content: "Book a free site visit with ShubhRang" },
+      { property: "og:title", content: "Book a free site visit with Janvi Construction" },
       {
         property: "og:description",
         content: "Get a no-obligation inspection and quote within 48 hours.",

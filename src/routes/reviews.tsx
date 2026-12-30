@@ -1,19 +1,20 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { PageHero } from "@/components/site/PageHero";
 import { ReviewsFull } from "@/components/site/Testimonials";
+import { Achievements } from "@/components/site/Achievements";
 import { CtaBand } from "@/components/site/CtaBand";
 import lobbyImg from "@/assets/society-lobby.jpg";
 
 export const Route = createFileRoute("/reviews")({
   head: () => ({
     meta: [
-      { title: "Client Reviews — 4.9★ from 420+ Societies & Homes | ShubhRang" },
+      { title: "Client Reviews — 4.9★ from 420+ Societies & Homes | Janvi Construction" },
       {
         name: "description",
         content:
           "Read what society secretaries, chairpersons, residents and facility heads say about our painting and waterproofing work.",
       },
-      { property: "og:title", content: "What our clients say about ShubhRang" },
+      { property: "og:title", content: "What our clients say about Janvi Construction" },
       {
         property: "og:description",
         content: "Rated 4.9 out of 5 by housing societies, offices and home owners.",
@@ -35,7 +36,8 @@ function ReviewsPage() {
         text="Real words from the people who trusted us with their buildings and homes."
       />
       <ReviewsFull />
-      <CtaBand title="Join 350+ happy societies." />
+      <Achievements className="pt-0 lg:pt-0" />
+      <CtaBand title="Join 50+ happy societies." />
     </>
   );
 }

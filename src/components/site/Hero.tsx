@@ -23,7 +23,7 @@ export function Hero() {
                 <Star key={i} className="size-3.5 fill-primary-glow text-primary-glow" />
               ))}
             </span>
-            Trusted by 350+ housing societies
+            Trusted by 50+ housing societies since 2015
           </div>
 
           <h1

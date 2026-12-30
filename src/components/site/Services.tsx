@@ -39,9 +39,9 @@ const featured = [
     title: "Interior painting",
     text: "Smooth, odour-free finishes with furniture covered and rooms cleaned before we leave.",
     includes: [
-      "Furniture moving & full floor covering",
-      "Putty, sanding and wall levelling",
-      "Low-odour, washable emulsions",
+      "Surface sanding, wiping clean & furniture covering",
+      "2 coats of putty & 2 coats of suitable primer",
+      "2 coats of low-odour, washable topcoat paint",
       "Same-day room clean-up",
     ],
     from: "₹14 / sq. ft.",

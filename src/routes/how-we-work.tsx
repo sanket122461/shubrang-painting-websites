@@ -1,19 +1,22 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { PageHero } from "@/components/site/PageHero";
 import { Process, SafetyPromise, Timeline } from "@/components/site/Process";
+import { InteriorProcess } from "@/components/site/InteriorProcess";
+import { Credentials } from "@/components/site/Credentials";
+import { TeamStrength } from "@/components/site/TeamStrength";
 import { CtaBand } from "@/components/site/CtaBand";
 import afterImg from "@/assets/after-building.jpg";
 
 export const Route = createFileRoute("/how-we-work")({
   head: () => ({
     meta: [
-      { title: "How We Work — Our 4-Step Painting Process | ShubhRang" },
+      { title: "How We Work — Our 4-Step Painting Process | Janvi Construction" },
       {
         name: "description",
         content:
           "From free site visit to clean handover: our process, typical project timelines and the safety promises we keep on every society site.",
       },
-      { property: "og:title", content: "How ShubhRang paints your society" },
+      { property: "og:title", content: "How Janvi Construction paints your society" },
       {
         property: "og:description",
         content: "A simple 4-step process, realistic timelines and strict on-site safety.",
@@ -35,9 +38,11 @@ function HowWeWorkPage() {
         text="No surprises for your committee and no disturbance for your residents — here's exactly what happens and when."
       />
       <Process />
+      <InteriorProcess />
       <Timeline />
       <SafetyPromise />
-      <div className="pt-24 lg:pt-32" />
+      <Credentials className="pb-0 lg:pb-0" />
+      <TeamStrength />
       <CtaBand title="Let's plan your project timeline together." />
     </>
   );

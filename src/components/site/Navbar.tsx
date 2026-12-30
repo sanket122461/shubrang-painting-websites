@@ -18,7 +18,27 @@ export function Logo({ light = false }: { light?: boolean }) {
   return (
     <Link to="/" className="flex items-center gap-2.5">
       <span className="relative grid size-10 place-items-center overflow-hidden rounded-xl bg-gradient-paint shadow-paint">
-        <span className="font-display text-lg font-extrabold text-primary-foreground">S</span>
+        <svg
+          viewBox="0 0 64 64"
+          aria-hidden="true"
+          className="relative z-10 size-8 text-primary-foreground"
+        >
+          <path
+            d="M17 20.5 L32 10.5 L47 20.5"
+            fill="none"
+            stroke="currentColor"
+            strokeWidth="5"
+            strokeLinecap="round"
+            strokeLinejoin="round"
+          />
+          <path
+            d="M40 28 V41 A8.5 8.5 0 0 1 23 42.5"
+            fill="none"
+            stroke="currentColor"
+            strokeWidth="6.2"
+            strokeLinecap="round"
+          />
+        </svg>
         <span className="absolute -bottom-1 -right-1 size-4 rounded-full bg-sage" />
       </span>
       <span className="leading-none">
@@ -36,7 +56,7 @@ export function Logo({ light = false }: { light?: boolean }) {
             light ? "text-on-image/70" : "text-muted-foreground",
           )}
         >
-          Painting & Construction
+          Painting & Waterproofing
         </span>
       </span>
     </Link>

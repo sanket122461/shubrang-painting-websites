@@ -38,8 +38,8 @@ export function WhyUs() {
             We treat your building like our own home.
           </h2>
           <p className="mt-5 text-lg text-muted-foreground">
-            For over 18 years, managing committees have trusted us because we show up, communicate
-            clearly and leave every compound cleaner than we found it.
+            Established in 2015, managing committees across Pune have trusted us because we show
+            up, communicate clearly and leave every compound cleaner than we found it.
           </p>
 
           <div className="mt-10 grid gap-6 sm:grid-cols-2">

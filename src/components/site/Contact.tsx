@@ -1,5 +1,5 @@
 import { useState, type FormEvent } from "react";
-import { Clock, Mail, MapPin, Phone, Send } from "lucide-react";
+import { Clock, Mail, MapPin, Phone, Send, User } from "lucide-react";
 import { toast } from "sonner";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
@@ -65,6 +65,7 @@ export function Contact() {
 
             <ul className="mt-10 space-y-5">
               {[
+                { icon: User, label: `${business.owner} — Owner` },
                 { icon: Phone, label: business.phone, href: business.phoneHref },
                 { icon: Mail, label: business.email, href: `mailto:${business.email}` },
                 { icon: MapPin, label: business.address },
